@@ -17,7 +17,7 @@
     "esbuild": "0.14.54",
     "framer-motion": "11.13.5",
     "mdx-bundler": "8.1.0",
-    "next": "16.2.9",
+    "next": "16.5.3",
     "next-seo": "4.29.0",
     "next-themes": "0.4.6",
     "react": "19.2.7",
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@elastic/elasticsearch": "7.17.13",
-    "@next/bundle-analyzer": "16.2.9",
+    "@next/bundle-analyzer": "16.5.3",
     "@svgr/webpack": "8.1.0",
     "autoprefixer": "10.5.0",
     "cross-env": "10.1.0",
@@ -36,7 +36,7 @@
     "file-loader": "6.2.0",
     "globby": "12.2.0",
     "gray-matter": "4.0.3",
-    "postcss": "8.5.15",
+    "postcss": "8.5.35",
     "prettier": "3.8.4",
     "reading-time": "1.5.0",
     "rehype": "11.0.0",
@@ -52,6 +52,8 @@
   "overrides": {
     "uuid": "11.1.1",
     "estree-util-value-to-estree": "3.5.0",
-    "postcss": "8.5.15"
+    "postcss": "8.5.35",
+    "toml": "5.0.1",
+    "postcss-selector-parser": "6.1.6"
   }
 }
