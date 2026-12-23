@@ -29,7 +29,6 @@
   "devDependencies": {
     "@elastic/elasticsearch": "7.17.13",
     "@next/bundle-analyzer": "16.5.3",
-    "@svgr/webpack": "8.1.0",
     "autoprefixer": "10.5.0",
     "cross-env": "10.1.0",
     "dotenv": "17.4.2",

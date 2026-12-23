@@ -6,12 +6,4 @@ module.exports = withBundleAnalyzer({
   experimental: { esmExternals: true },
   reactStrictMode: true,
   turbopack: {},
-  webpack: (config, options) => {
-    config.module.rules.push({
-      test: /\.svg$/,
-      use: ['@svgr/webpack'],
-    })
-
-    return config
-  },
 })
